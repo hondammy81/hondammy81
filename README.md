@@ -2,6 +2,8 @@
 
 # Dammy Okunlola
 
+![Detroit, CIS Cybersecurity](https://img.shields.io/badge/Detroit-CIS%20Cybersecurity-1f3a5f?style=flat-square)
+
 **CIS cybersecurity student at WCCCD · Detroit, Michigan**
 
 Security tools and systems, built and shipped in public where I can.
